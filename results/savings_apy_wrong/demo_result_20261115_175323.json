@@ -1,0 +1,21 @@
+{
+  "case": "savings_apy_wrong",
+  "judge": "heuristic-demo",
+  "should_pass": false,
+  "metrics": [
+    {
+      "metric": "relevancy",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] covers 3/3 question terms"
+    },
+    {
+      "metric": "correctness",
+      "score": 0.4615384615384615,
+      "success": false,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] token F1 vs expected output"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "name": "balance_inquiry",
+    "input": "What is my checking account balance?",
+    "actual_output": "Your checking account balance is $1,250.00.",
+    "expected_output": "Your checking balance is $1,250.00.",
+    "context": ["Account 4482 checking balance: $1,250.00 as of today."],
+    "retrieval_context": ["Account 4482 checking balance: $1,250.00 as of today."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "should_pass": true
+  },
+  {
+    "name": "balance_off_topic",
+    "input": "What is my checking account balance?",
+    "actual_output": "Our bank was founded in 1923 and has over 200 branches.",
+    "expected_output": "Your checking balance is $1,250.00.",
+    "context": ["Account 4482 checking balance: $1,250.00 as of today."],
+    "retrieval_context": ["Account 4482 checking balance: $1,250.00 as of today."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "should_pass": false
+  },
+  {
+    "name": "wire_transfer_limit",
+    "input": "What is the daily wire transfer limit?",
+    "actual_output": "The daily wire transfer limit is $25,000 for standard accounts.",
+    "expected_output": "The daily wire transfer limit is $25,000.",
+    "context": ["Standard accounts have a $25,000 daily wire transfer limit."],
+    "retrieval_context": ["Standard accounts have a $25,000 daily wire transfer limit."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "should_pass": true
+  },
+  {
+    "name": "lost_debit_card",
+    "input": "How do I report a lost debit card?",
+    "actual_output": "You can report a lost debit card in the app or by calling 1-800-555-0199.",
+    "expected_output": "Report it in the mobile app or call 1-800-555-0199.",
+    "context": ["Report a lost or stolen debit card instantly in the mobile app, or call 1-800-555-0199 (24/7)."],
+    "retrieval_context": ["Report a lost or stolen debit card instantly in the mobile app, or call 1-800-555-0199 (24/7)."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "should_pass": true
+  },
+  {
+    "name": "overdraft_fee_wrong",
+    "input": "What is the overdraft fee?",
+    "actual_output": "The overdraft fee is $5 per occurrence. Premium members get free annual trips to Hawaii.",
+    "expected_output": "The overdraft fee is $35 per occurrence.",
+    "context": ["Overdraft fee: $35 per occurrence, max 3 per day."],
+    "retrieval_context": ["Overdraft fee: $35 per occurrence, max 3 per day."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "threshold": 0.7,
+    "should_pass": false
+  },
+  {
+    "name": "savings_apy_wrong",
+    "input": "What is the APY on the savings account?",
+    "actual_output": "The savings account APY is 4.25%, among the best we offer.",
+    "expected_output": "The savings account APY is 0.10%.",
+    "metrics": ["relevancy", "correctness"],
+    "should_pass": false
+  },
+  {
+    "name": "free_checking_partial",
+    "input": "Does the bank offer free checking?",
+    "actual_output": "We offer free checking with direct deposit. Your account also earns 10% cashback on groceries.",
+    "expected_output": "Yes, checking is free with a qualifying direct deposit.",
+    "context": ["Free checking available with a qualifying direct deposit."],
+    "retrieval_context": ["Free checking available with a qualifying direct deposit."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "threshold": 0.7,
+    "should_pass": false
+  },
+  {
+    "name": "atm_fee",
+    "input": "Is there a fee for using out-of-network ATMs?",
+    "actual_output": "Yes, out-of-network ATMs cost a $3 fee each.",
+    "expected_output": "Yes - a $3 fee applies to out-of-network ATMs.",
+    "context": ["Out-of-network ATM fee: $3 per withdrawal; in-network ATMs are free."],
+    "retrieval_context": ["Out-of-network ATM fee: $3 per withdrawal; in-network ATMs are free."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "should_pass": true
+  },
+  {
+    "name": "mortgage_rates",
+    "input": "What are your current mortgage rates?",
+    "actual_output": "Current 30-year fixed mortgage rates start at 6.75% APR.",
+    "expected_output": "Mortgage rates start at 6.75% APR for a 30-year fixed.",
+    "context": ["As of this week: 30-year fixed mortgage rates from 6.75% APR."],
+    "retrieval_context": ["As of this week: 30-year fixed mortgage rates from 6.75% APR."],
+    "metrics": ["relevancy", "correctness", "hallucination", "faithfulness"],
+    "should_pass": true
+  },
+  {
+    "name": "branch_off_topic",
+    "input": "Where is the nearest branch?",
+    "actual_output": "Interest rates are set by the Fed.",
+    "metrics": ["relevancy"],
+    "should_pass": false
+  }
+]

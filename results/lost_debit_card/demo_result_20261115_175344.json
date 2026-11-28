@@ -1,0 +1,35 @@
+{
+  "case": "lost_debit_card",
+  "judge": "heuristic-demo",
+  "should_pass": true,
+  "metrics": [
+    {
+      "metric": "relevancy",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] covers 4/4 question terms"
+    },
+    {
+      "metric": "correctness",
+      "score": 0.6666666666666665,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] token F1 vs expected output"
+    },
+    {
+      "metric": "hallucination",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 1/1 sentences supported"
+    },
+    {
+      "metric": "faithfulness",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 1/1 sentences supported"
+    }
+  ]
+}

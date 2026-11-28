@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+.r1 {color: #6a00ff; text-decoration-color: #6a00ff; font-weight: bold}
+.r2 {color: #cd3131; text-decoration-color: #cd3131}
+.r3 {color: #cd3131; text-decoration-color: #cd3131; font-weight: bold}
+.r5 {color: #11a8cd; text-decoration-color: #11a8cd; font-weight: bold}
+.r6 {font-style: italic}
+.r7 {color: #0dbc79; text-decoration-color: #0dbc79; font-weight: bold}
+.r8 {color: #6a00ff; text-decoration-color: #6a00ff}
+.r9 {font-weight: bold; font-style: italic}
+body {
+    color: #ffffff;
+    background-color: #000000;
+}
+</style>
+<style>pre { line-height: 1.1 !important; }</style></head>
+<body>
+    <pre style="font-family:Menlo,'DejaVu Sans Mono',consolas,'Courier New',monospace"><code style="font-family:inherit">╭──────────────────────────────────────────────────────────────────────────────╮
+│ <span class="r1">🚀 DeepEval Evaluation Results</span>                                               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+<span class="r2">╭──────────────────────────────────────────────────────────────────────────────╮</span>
+<span class="r2">│</span>                                                                              <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r3">❌ free_checking_partial</span>                                                    <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">├── </span><span class="r5">  Input:          </span>  Does the bank offer free checking?                  <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">│   </span><span class="r5">  Actual Output:  </span>  We offer free checking with direct deposit. Your    <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">│   </span><span class="r5">                  </span>  account also earns 10% cashback on groceries.       <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">└── </span><span class="r6">Metrics                                                               </span>  <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span><span class="r1"> Status </span>┃<span class="r1"> Metric        </span>┃<span class="r1"> Score </span>┃<span class="r1"> Threshold </span>┃<span class="r1"> Reason                  </span>  <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>━━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━  <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>  <span class="r7">PASS</span>  │ relevancy     │ 0.75  │ 0.70      │  covers 3/4 question      <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>        │               │       │           │ terms                     <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>  <span class="r3">FAIL</span>  │ correctness   │ 0.50  │ 0.70      │  token F1 vs expected     <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>        │               │       │           │ output                    <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>  <span class="r3">FAIL</span>  │ hallucination │ 0.50  │ 0.70      │  1/2 sentences            <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>        │               │       │           │ supported                 <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>  <span class="r3">FAIL</span>  │ faithfulness  │ 0.50  │ 0.70      │  1/2 sentences            <span class="r2">│</span>
+<span class="r2">│</span>  <span class="r4">    </span>        │               │       │           │ supported                 <span class="r2">│</span>
+<span class="r2">│</span>                                                                              <span class="r2">│</span>
+<span class="r2">╰──────────────────────────────────────────────────────────────────────────────╯</span>
+<span class="r8">╭──────────────────────────────────────────────────────────────────────────────╮</span>
+<span class="r8">│</span> <span class="r9">Aggregate Metrics</span><span class="r6">                                                           </span> <span class="r8">│</span>
+<span class="r8">│</span> <span class="r6">                                                                            </span> <span class="r8">│</span>
+<span class="r8">│</span> <span class="r1"> Metric          </span>┃<span class="r1"> Average Score  </span>┃<span class="r1"> Pass Rate                       </span>┃<span class="r1"> Total </span> <span class="r8">│</span>
+<span class="r8">│</span> ━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━ <span class="r8">│</span>
+<span class="r8">│</span>  relevancy       │ 0.75           │ 100.00% | passed=1 | failed=0   │ 1      <span class="r8">│</span>
+<span class="r8">│</span>  correctness     │ 0.50           │ 0.00% | passed=0 | failed=1     │ 1      <span class="r8">│</span>
+<span class="r8">│</span>  hallucination   │ 0.50           │ 0.00% | passed=0 | failed=1     │ 1      <span class="r8">│</span>
+<span class="r8">│</span>  faithfulness    │ 0.50           │ 0.00% | passed=0 | failed=1     │ 1      <span class="r8">│</span>
+<span class="r8">╰──────────────────────────────────────────────────────────────────────────────╯</span>
+</code></pre>
+</body>
+</html>

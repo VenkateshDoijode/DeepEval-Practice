@@ -1,0 +1,35 @@
+{
+  "case": "balance_off_topic",
+  "judge": "heuristic-demo",
+  "should_pass": false,
+  "metrics": [
+    {
+      "metric": "relevancy",
+      "score": 0.0,
+      "success": false,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] covers 0/3 question terms"
+    },
+    {
+      "metric": "correctness",
+      "score": 0.0,
+      "success": false,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] token F1 vs expected output"
+    },
+    {
+      "metric": "hallucination",
+      "score": 0.0,
+      "success": false,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 0/1 sentences supported"
+    },
+    {
+      "metric": "faithfulness",
+      "score": 0.0,
+      "success": false,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 0/1 sentences supported"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "case": "atm_fee",
+  "judge": "heuristic-demo",
+  "should_pass": true,
+  "metrics": [
+    {
+      "metric": "relevancy",
+      "score": 0.8,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] covers 4/5 question terms"
+    },
+    {
+      "metric": "correctness",
+      "score": 0.7692307692307692,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] token F1 vs expected output"
+    },
+    {
+      "metric": "hallucination",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 1/1 sentences supported"
+    },
+    {
+      "metric": "faithfulness",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 1/1 sentences supported"
+    }
+  ]
+}

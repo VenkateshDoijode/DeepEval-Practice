@@ -1,0 +1,14 @@
+{
+  "case": "branch_off_topic",
+  "judge": "heuristic-demo",
+  "should_pass": false,
+  "metrics": [
+    {
+      "metric": "relevancy",
+      "score": 0.0,
+      "success": false,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] covers 0/2 question terms"
+    }
+  ]
+}

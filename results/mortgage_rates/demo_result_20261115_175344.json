@@ -1,0 +1,35 @@
+{
+  "case": "mortgage_rates",
+  "judge": "heuristic-demo",
+  "should_pass": true,
+  "metrics": [
+    {
+      "metric": "relevancy",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] covers 3/3 question terms"
+    },
+    {
+      "metric": "correctness",
+      "score": 0.9473684210526316,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] token F1 vs expected output"
+    },
+    {
+      "metric": "hallucination",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 1/1 sentences supported"
+    },
+    {
+      "metric": "faithfulness",
+      "score": 1.0,
+      "success": true,
+      "threshold": 0.5,
+      "reason": "[heuristic demo] 1/1 sentences supported"
+    }
+  ]
+}
